@@ -37,6 +37,8 @@ curl -H "Content-Type: text/csv; charset=utf-8" --data-binary @beispiele/schaede
 
 ## Aufbau
 
+Eine ausführliche Beschreibung steht in der [ANLEITUNG.md](ANLEITUNG.md).
+
 Controller (HTTP) → Service (Regeln) → Repository (Datenbank H2).
 
 ## Grenzen
