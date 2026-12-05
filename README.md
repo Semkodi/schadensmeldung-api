@@ -1,7 +1,7 @@
 # schadensmeldung-api
 
-Kleines **Lernprojekt**: eine REST-API zum Erfassen von Versicherungsschäden mit Java 21 und Spring Boot.
-Die Idee stammt vom Schadensmelder einer Makler-Website. Diese API ist dort **nicht** im Einsatz.
+**Prototyp** (Einsatz beim Makler geplant): eine REST-API zum Erfassen von Versicherungsschäden mit Java 21 und Spring Boot.
+Die Idee stammt vom Schadensmelder einer Makler-Website. Noch ist die API dort **nicht** im Einsatz; vorher fehlen unter anderem Anmeldung, Rechte und HTTPS.
 
 ## Funktionen
 

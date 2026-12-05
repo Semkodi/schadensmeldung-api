@@ -3,7 +3,7 @@
 ## Die Idee
 
 Ausgangspunkt war der Schadensmelder einer Makler-Website, in dem man einen Schaden in vier Schritten meldet.
-Dieses Lernprojekt bildet die Serverseite dazu mit Java nach. Zusätzlich kommt ein CSV-Import in Blöcken dazu.
+Dieser Prototyp bildet die Serverseite dazu mit Java ab; der Einsatz beim Makler ist geplant. Zusätzlich kommt ein CSV-Import in Blöcken dazu.
 
 ## Voraussetzungen
 
